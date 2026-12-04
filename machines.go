@@ -40,7 +40,7 @@ func getProcessingTime(machines MachineSlice) int {
 	for _, machine := range machines {
 		sum := 0
 		for _, job := range machine.AssignedJobs {
-			sum += job.Seconds
+			sum += job.Duration
 		}
 		if sum > longest {
 			longest = sum

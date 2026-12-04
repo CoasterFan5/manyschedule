@@ -1,13 +1,15 @@
 package main
 
 import (
-	"fmt"
-	"math/rand"
+	"encoding/json"
+	"log"
+	"os"
 )
 
 type JobsStruct = struct {
-	Name    string `json:"name"`
-	Seconds int    `json:"seconds"`
+	Id       int `json:"id"`
+	Duration int `json:"duration"`
+	Sequence int `json:"sequence"`
 }
 type JobsList = []JobsStruct
 
@@ -16,16 +18,15 @@ func createJobsSlice() JobsList {
 	return jobs
 }
 
-func generateJobs(count int) JobsList {
+func ReadJobs() JobsList {
 	jobs := createJobsSlice()
 
-	for i := range count {
-		name := fmt.Sprintf("Job %d", i)
-		duration := 3600 + rand.Intn(3600) - 1800
-		jobs = append(jobs, JobsStruct{
-			Name:    name,
-			Seconds: duration,
-		})
+	// read file
+	fData, err := os.ReadFile("./in.json")
+	if err != nil {
+		log.Panic(err)
+		os.Exit(1)
 	}
+	json.Unmarshal(fData, &jobs)
 	return jobs
 }
