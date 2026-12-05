@@ -19,4 +19,13 @@ func main() {
 	machineManager.init(12)
 
 	spt(machineManager, jobManager)
+
+	//reset and run it again...
+	jobManager = JobManager{}
+	jobManager.LoadFromFile()
+
+	machineManager = MachineManager{}
+	machineManager.init(12)
+
+	randAssignment(machineManager, jobManager)
 }
