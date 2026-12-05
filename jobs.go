@@ -93,6 +93,20 @@ func (j *JobManager) GetLongestAllowedJob() *JobsStruct {
 	return longest
 }
 
+func (j *JobManager) GetShortestAllowedJob() *JobsStruct {
+	allowed := j.GetAllowedJobs()
+	if len(allowed) == 0 {
+		return nil
+	}
+	shortest := allowed[0]
+	for _, item := range allowed {
+		if item.Duration < shortest.Duration {
+			shortest = item
+		}
+	}
+	return shortest
+}
+
 func (j *JobManager) IsComplete() bool {
 	for _, item := range j.Jobs {
 		if !item.Completed {

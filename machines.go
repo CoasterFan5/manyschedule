@@ -12,6 +12,9 @@ type MachineStruct struct {
 	Name                    string      `json:"name"`
 	Assignments             Assignments `json:"assignments"`
 	ProcessingTimeRemaining int
+	ActiveTimeSum           int `json:"activeTime"`
+	FinishTime              int `json:"finishTime"`
+	InactiveTotal           int `json:"inactiveTotal"`
 }
 
 type MachineSlice = []*MachineStruct
@@ -68,16 +71,28 @@ func (mm MachineManager) Update(minute int) {
 	}
 }
 
-func getProcessingTime(machines MachineSlice) int {
-	longest := 0
-	for _, machine := range machines {
-		sum := 0
-		for _, job := range machine.Assignments {
-			sum += job.Duration
+func (mm *MachineManager) CalculateResults() {
+	latestEndTime := 0
+	for _, machine := range mm.machines {
+		latestMachineEndTime := 0
+		processingTime := 0
+		for startTime, job := range machine.Assignments {
+			processingTime += job.Duration
+			endTime := job.Duration + startTime
+			if endTime > latestEndTime {
+				latestEndTime = endTime
+			}
+			if endTime > latestMachineEndTime {
+				latestMachineEndTime = endTime
+			}
+
 		}
-		if sum > longest {
-			longest = sum
-		}
+		machine.FinishTime = latestMachineEndTime
+		machine.ActiveTimeSum = processingTime
 	}
-	return longest
+
+	for _, machine := range mm.machines {
+		machine.InactiveTotal = latestEndTime - machine.ActiveTimeSum
+	}
+
 }

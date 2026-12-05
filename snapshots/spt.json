@@ -1,0 +1,726 @@
+[
+  {
+    "name": "Machine #0",
+    "assignments": {
+      "0": {
+        "id": 147,
+        "duration": 51,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "126": {
+        "id": 121,
+        "duration": 93,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "219": {
+        "id": 71,
+        "duration": 150,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "369": {
+        "id": 35,
+        "duration": 185,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "51": {
+        "id": 3,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "554": {
+        "id": 75,
+        "duration": 235,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "789": {
+        "id": 11,
+        "duration": 334,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1123,
+    "finishTime": 1123,
+    "inactiveTotal": 205
+  },
+  {
+    "name": "Machine #1",
+    "assignments": {
+      "0": {
+        "id": 123,
+        "duration": 55,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "130": {
+        "id": 135,
+        "duration": 104,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "234": {
+        "id": 37,
+        "duration": 156,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "390": {
+        "id": 145,
+        "duration": 186,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "55": {
+        "id": 5,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "576": {
+        "id": 7,
+        "duration": 237,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "813": {
+        "id": 27,
+        "duration": 355,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1168,
+    "finishTime": 1168,
+    "inactiveTotal": 160
+  },
+  {
+    "name": "Machine #2",
+    "assignments": {
+      "0": {
+        "id": 113,
+        "duration": 56,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "131": {
+        "id": 45,
+        "duration": 107,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "238": {
+        "id": 131,
+        "duration": 166,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "404": {
+        "id": 57,
+        "duration": 188,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "56": {
+        "id": 47,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "592": {
+        "id": 51,
+        "duration": 237,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "829": {
+        "id": 43,
+        "duration": 355,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1184,
+    "finishTime": 1184,
+    "inactiveTotal": 144
+  },
+  {
+    "name": "Machine #3",
+    "assignments": {
+      "0": {
+        "id": 151,
+        "duration": 58,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "133": {
+        "id": 139,
+        "duration": 112,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "245": {
+        "id": 23,
+        "duration": 170,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "415": {
+        "id": 33,
+        "duration": 190,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "58": {
+        "id": 61,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "605": {
+        "id": 39,
+        "duration": 238,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "843": {
+        "id": 21,
+        "duration": 394,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1237,
+    "finishTime": 1237,
+    "inactiveTotal": 91
+  },
+  {
+    "name": "Machine #4",
+    "assignments": {
+      "0": {
+        "id": 95,
+        "duration": 59,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "134": {
+        "id": 109,
+        "duration": 113,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "247": {
+        "id": 137,
+        "duration": 175,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "422": {
+        "id": 55,
+        "duration": 195,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "59": {
+        "id": 73,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "617": {
+        "id": 65,
+        "duration": 241,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "858": {
+        "id": 119,
+        "duration": 470,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1328,
+    "finishTime": 1328,
+    "inactiveTotal": 0
+  },
+  {
+    "name": "Machine #5",
+    "assignments": {
+      "0": {
+        "id": 49,
+        "duration": 60,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "135": {
+        "id": 115,
+        "duration": 117,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "252": {
+        "id": 25,
+        "duration": 181,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "433": {
+        "id": 107,
+        "duration": 195,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "60": {
+        "id": 89,
+        "duration": 75,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "628": {
+        "id": 149,
+        "duration": 247,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 875,
+    "finishTime": 875,
+    "inactiveTotal": 453
+  },
+  {
+    "name": "Machine #6",
+    "assignments": {
+      "0": {
+        "id": 67,
+        "duration": 62,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "140": {
+        "id": 15,
+        "duration": 119,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "259": {
+        "id": 41,
+        "duration": 181,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "440": {
+        "id": 129,
+        "duration": 195,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "62": {
+        "id": 93,
+        "duration": 78,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "635": {
+        "id": 103,
+        "duration": 271,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 906,
+    "finishTime": 906,
+    "inactiveTotal": 422
+  },
+  {
+    "name": "Machine #7",
+    "assignments": {
+      "0": {
+        "id": 69,
+        "duration": 62,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "142": {
+        "id": 1,
+        "duration": 127,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "269": {
+        "id": 79,
+        "duration": 181,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "450": {
+        "id": 29,
+        "duration": 204,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "62": {
+        "id": 143,
+        "duration": 80,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "654": {
+        "id": 85,
+        "duration": 291,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 945,
+    "finishTime": 945,
+    "inactiveTotal": 383
+  },
+  {
+    "name": "Machine #8",
+    "assignments": {
+      "0": {
+        "id": 133,
+        "duration": 63,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "150": {
+        "id": 87,
+        "duration": 129,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "279": {
+        "id": 9,
+        "duration": 182,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "461": {
+        "id": 77,
+        "duration": 204,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "63": {
+        "id": 101,
+        "duration": 87,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "665": {
+        "id": 91,
+        "duration": 305,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 970,
+    "finishTime": 970,
+    "inactiveTotal": 358
+  },
+  {
+    "name": "Machine #9",
+    "assignments": {
+      "0": {
+        "id": 19,
+        "duration": 67,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "156": {
+        "id": 127,
+        "duration": 140,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "296": {
+        "id": 13,
+        "duration": 182,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "478": {
+        "id": 105,
+        "duration": 212,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "67": {
+        "id": 99,
+        "duration": 89,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "690": {
+        "id": 125,
+        "duration": 323,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1013,
+    "finishTime": 1013,
+    "inactiveTotal": 315
+  },
+  {
+    "name": "Machine #10",
+    "assignments": {
+      "0": {
+        "id": 153,
+        "duration": 68,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "158": {
+        "id": 111,
+        "duration": 141,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "299": {
+        "id": 97,
+        "duration": 182,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "481": {
+        "id": 117,
+        "duration": 219,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "68": {
+        "id": 31,
+        "duration": 90,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "700": {
+        "id": 17,
+        "duration": 326,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1026,
+    "finishTime": 1026,
+    "inactiveTotal": 302
+  },
+  {
+    "name": "Machine #11",
+    "assignments": {
+      "0": {
+        "id": 81,
+        "duration": 74,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "164": {
+        "id": 59,
+        "duration": 148,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "312": {
+        "id": 63,
+        "duration": 183,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "495": {
+        "id": 53,
+        "duration": 230,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "725": {
+        "id": 141,
+        "duration": 326,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      },
+      "74": {
+        "id": 83,
+        "duration": 90,
+        "sequence": 0,
+        "dependsOn": 0,
+        "completed": true,
+        "assigned": true
+      }
+    },
+    "ProcessingTimeRemaining": 0,
+    "activeTime": 1051,
+    "finishTime": 1051,
+    "inactiveTotal": 277
+  }
+]

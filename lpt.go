@@ -31,6 +31,7 @@ func lpt(mm MachineManager, jm JobManager) {
 		mm.Update(minute)
 	}
 	// make a snapshot
+	mm.CalculateResults()
 	mm.WriteSnapshot("lpt")
 	fmt.Println("done")
 }
