@@ -1,772 +1,695 @@
 [
   {
     "id": 1,
-    "duration": 127,
-    "sequence": 1
+    "duration": 127
   },
   {
     "id": 2,
     "duration": 127,
-    "sequence": 1
+    "dependsOn": 1
   },
   {
     "id": 3,
-    "duration": 75,
-    "sequence": 3
+    "duration": 75
   },
   {
     "id": 4,
     "duration": 75,
-    "sequence": 3
+    "dependsOn": 3
   },
   {
     "id": 5,
-    "duration": 75,
-    "sequence": 5
+    "duration": 75
   },
   {
     "id": 6,
     "duration": 75,
-    "sequence": 5
+    "dependsOn": 5
   },
   {
     "id": 7,
-    "duration": 237,
-    "sequence": 7
+    "duration": 237
   },
   {
     "id": 8,
     "duration": 237,
-    "sequence": 7
+    "dependsOn": 7
   },
   {
     "id": 9,
-    "duration": 182,
-    "sequence": 9
+    "duration": 182
   },
   {
     "id": 10,
     "duration": 182,
-    "sequence": 9
+    "dependsOn": 9
   },
   {
     "id": 11,
-    "duration": 334,
-    "sequence": 11
+    "duration": 334
   },
   {
     "id": 12,
     "duration": 334,
-    "sequence": 11
+    "dependsOn": 11
   },
   {
     "id": 13,
-    "duration": 182,
-    "sequence": 13
+    "duration": 182
   },
   {
     "id": 14,
     "duration": 182,
-    "sequence": 13
+    "dependsOn": 13
   },
   {
     "id": 15,
-    "duration": 119,
-    "sequence": 15
+    "duration": 119
   },
   {
     "id": 16,
     "duration": 119,
-    "sequence": 15
+    "dependsOn": 15
   },
   {
     "id": 17,
-    "duration": 326,
-    "sequence": 17
+    "duration": 326
   },
   {
     "id": 18,
     "duration": 326,
-    "sequence": 17
+    "dependsOn": 17
   },
   {
     "id": 19,
-    "duration": 67,
-    "sequence": 19
+    "duration": 67
   },
   {
     "id": 20,
     "duration": 67,
-    "sequence": 19
+    "dependsOn": 19
   },
   {
     "id": 21,
-    "duration": 394,
-    "sequence": 21
+    "duration": 394
   },
   {
     "id": 22,
     "duration": 394,
-    "sequence": 21
+    "dependsOn": 21
   },
   {
     "id": 23,
-    "duration": 170,
-    "sequence": 23
+    "duration": 170
   },
   {
     "id": 24,
     "duration": 170,
-    "sequence": 23
+    "dependsOn": 23
   },
   {
     "id": 25,
-    "duration": 181,
-    "sequence": 25
+    "duration": 181
   },
   {
     "id": 26,
     "duration": 181,
-    "sequence": 25
+    "dependsOn": 25
   },
   {
     "id": 27,
-    "duration": 355,
-    "sequence": 27
+    "duration": 355
   },
   {
     "id": 28,
     "duration": 355,
-    "sequence": 27
+    "dependsOn": 27
   },
   {
     "id": 29,
-    "duration": 204,
-    "sequence": 29
+    "duration": 204
   },
   {
     "id": 30,
     "duration": 204,
-    "sequence": 29
+    "dependsOn": 29
   },
   {
     "id": 31,
-    "duration": 90,
-    "sequence": 31
+    "duration": 90
   },
   {
     "id": 32,
     "duration": 90,
-    "sequence": 31
+    "dependsOn": 31
   },
   {
     "id": 33,
-    "duration": 190,
-    "sequence": 33
+    "duration": 190
   },
   {
     "id": 34,
     "duration": 190,
-    "sequence": 33
+    "dependsOn": 33
   },
   {
     "id": 35,
-    "duration": 185,
-    "sequence": 35
+    "duration": 185
   },
   {
     "id": 36,
     "duration": 185,
-    "sequence": 35
+    "dependsOn": 35
   },
   {
     "id": 37,
-    "duration": 156,
-    "sequence": 37
+    "duration": 156
   },
   {
     "id": 38,
     "duration": 156,
-    "sequence": 37
+    "dependsOn": 37
   },
   {
     "id": 39,
-    "duration": 238,
-    "sequence": 39
+    "duration": 238
   },
   {
     "id": 40,
     "duration": 238,
-    "sequence": 39
+    "dependsOn": 39
   },
   {
     "id": 41,
-    "duration": 181,
-    "sequence": 41
+    "duration": 181
   },
   {
     "id": 42,
     "duration": 181,
-    "sequence": 41
+    "dependsOn": 41
   },
   {
     "id": 43,
-    "duration": 355,
-    "sequence": 43
+    "duration": 355
   },
   {
     "id": 44,
     "duration": 355,
-    "sequence": 43
+    "dependsOn": 43
   },
   {
     "id": 45,
-    "duration": 107,
-    "sequence": 45
+    "duration": 107
   },
   {
     "id": 46,
     "duration": 107,
-    "sequence": 45
+    "dependsOn": 45
   },
   {
     "id": 47,
-    "duration": 75,
-    "sequence": 47
+    "duration": 75
   },
   {
     "id": 48,
     "duration": 75,
-    "sequence": 47
+    "dependsOn": 47
   },
   {
     "id": 49,
-    "duration": 60,
-    "sequence": 49
+    "duration": 60
   },
   {
     "id": 50,
     "duration": 60,
-    "sequence": 49
+    "dependsOn": 49
   },
   {
     "id": 51,
-    "duration": 237,
-    "sequence": 51
+    "duration": 237
   },
   {
     "id": 52,
     "duration": 237,
-    "sequence": 51
+    "dependsOn": 51
   },
   {
     "id": 53,
-    "duration": 230,
-    "sequence": 53
+    "duration": 230
   },
   {
     "id": 54,
     "duration": 230,
-    "sequence": 53
+    "dependsOn": 53
   },
   {
     "id": 55,
-    "duration": 195,
-    "sequence": 55
+    "duration": 195
   },
   {
     "id": 56,
     "duration": 195,
-    "sequence": 55
+    "dependsOn": 55
   },
   {
     "id": 57,
-    "duration": 188,
-    "sequence": 57
+    "duration": 188
   },
   {
     "id": 58,
     "duration": 188,
-    "sequence": 57
+    "dependsOn": 57
   },
   {
     "id": 59,
-    "duration": 148,
-    "sequence": 59
+    "duration": 148
   },
   {
     "id": 60,
     "duration": 148,
-    "sequence": 59
+    "dependsOn": 59
   },
   {
     "id": 61,
-    "duration": 75,
-    "sequence": 61
+    "duration": 75
   },
   {
     "id": 62,
     "duration": 75,
-    "sequence": 61
+    "dependsOn": 61
   },
   {
     "id": 63,
-    "duration": 183,
-    "sequence": 63
+    "duration": 183
   },
   {
     "id": 64,
     "duration": 183,
-    "sequence": 63
+    "dependsOn": 63
   },
   {
     "id": 65,
-    "duration": 241,
-    "sequence": 65
+    "duration": 241
   },
   {
     "id": 66,
     "duration": 241,
-    "sequence": 65
+    "dependsOn": 65
   },
   {
     "id": 67,
-    "duration": 62,
-    "sequence": 67
+    "duration": 62
   },
   {
     "id": 68,
     "duration": 62,
-    "sequence": 67
+    "dependsOn": 67
   },
   {
     "id": 69,
-    "duration": 62,
-    "sequence": 69
+    "duration": 62
   },
   {
     "id": 70,
     "duration": 62,
-    "sequence": 69
+    "dependsOn": 69
   },
   {
     "id": 71,
-    "duration": 150,
-    "sequence": 71
+    "duration": 150
   },
   {
     "id": 72,
     "duration": 150,
-    "sequence": 71
+    "dependsOn": 71
   },
   {
     "id": 73,
-    "duration": 75,
-    "sequence": 73
+    "duration": 75
   },
   {
     "id": 74,
     "duration": 75,
-    "sequence": 73
+    "dependsOn": 73
   },
   {
     "id": 75,
-    "duration": 235,
-    "sequence": 75
+    "duration": 235
   },
   {
     "id": 76,
     "duration": 235,
-    "sequence": 75
+    "dependsOn": 75
   },
   {
     "id": 77,
-    "duration": 204,
-    "sequence": 77
+    "duration": 204
   },
   {
     "id": 78,
     "duration": 204,
-    "sequence": 77
+    "dependsOn": 77
   },
   {
     "id": 79,
-    "duration": 181,
-    "sequence": 79
+    "duration": 181
   },
   {
     "id": 80,
     "duration": 181,
-    "sequence": 79
+    "dependsOn": 79
   },
   {
     "id": 81,
-    "duration": 74,
-    "sequence": 81
+    "duration": 74
   },
   {
     "id": 82,
     "duration": 74,
-    "sequence": 81
+    "dependsOn": 81
   },
   {
     "id": 83,
-    "duration": 90,
-    "sequence": 83
+    "duration": 90
   },
   {
     "id": 84,
     "duration": 90,
-    "sequence": 83
+    "dependsOn": 83
   },
   {
     "id": 85,
-    "duration": 291,
-    "sequence": 85
+    "duration": 291
   },
   {
     "id": 86,
     "duration": 291,
-    "sequence": 85
+    "dependsOn": 85
   },
   {
     "id": 87,
-    "duration": 129,
-    "sequence": 87
+    "duration": 129
   },
   {
     "id": 88,
     "duration": 129,
-    "sequence": 87
+    "dependsOn": 87
   },
   {
     "id": 89,
-    "duration": 75,
-    "sequence": 89
+    "duration": 75
   },
   {
     "id": 90,
     "duration": 75,
-    "sequence": 89
+    "dependsOn": 89
   },
   {
     "id": 91,
-    "duration": 305,
-    "sequence": 91
+    "duration": 305
   },
   {
     "id": 92,
     "duration": 305,
-    "sequence": 91
+    "dependsOn": 91
   },
   {
     "id": 93,
-    "duration": 78,
-    "sequence": 93
+    "duration": 78
   },
   {
     "id": 94,
     "duration": 78,
-    "sequence": 93
+    "dependsOn": 93
   },
   {
     "id": 95,
-    "duration": 59,
-    "sequence": 95
+    "duration": 59
   },
   {
     "id": 96,
     "duration": 59,
-    "sequence": 95
+    "dependsOn": 95
   },
   {
     "id": 97,
-    "duration": 182,
-    "sequence": 97
+    "duration": 182
   },
   {
     "id": 98,
     "duration": 182,
-    "sequence": 97
+    "dependsOn": 97
   },
   {
     "id": 99,
-    "duration": 89,
-    "sequence": 99
+    "duration": 89
   },
   {
     "id": 100,
     "duration": 89,
-    "sequence": 99
+    "dependsOn": 99
   },
   {
     "id": 101,
-    "duration": 87,
-    "sequence": 101
+    "duration": 87
   },
   {
     "id": 102,
     "duration": 87,
-    "sequence": 101
+    "dependsOn": 101
   },
   {
     "id": 103,
-    "duration": 271,
-    "sequence": 103
+    "duration": 271
   },
   {
     "id": 104,
     "duration": 271,
-    "sequence": 103
+    "dependsOn": 103
   },
   {
     "id": 105,
-    "duration": 212,
-    "sequence": 105
+    "duration": 212
   },
   {
     "id": 106,
     "duration": 212,
-    "sequence": 105
+    "dependsOn": 105
   },
   {
     "id": 107,
-    "duration": 195,
-    "sequence": 107
+    "duration": 195
   },
   {
     "id": 108,
     "duration": 195,
-    "sequence": 107
+    "dependsOn": 107
   },
   {
     "id": 109,
-    "duration": 113,
-    "sequence": 109
+    "duration": 113
   },
   {
     "id": 110,
     "duration": 113,
-    "sequence": 109
+    "dependsOn": 109
   },
   {
     "id": 111,
-    "duration": 141,
-    "sequence": 111
+    "duration": 141
   },
   {
     "id": 112,
     "duration": 141,
-    "sequence": 111
+    "dependsOn": 111
   },
   {
     "id": 113,
-    "duration": 56,
-    "sequence": 113
+    "duration": 56
   },
   {
     "id": 114,
     "duration": 56,
-    "sequence": 113
+    "dependsOn": 113
   },
   {
     "id": 115,
-    "duration": 117,
-    "sequence": 115
+    "duration": 117
   },
   {
     "id": 116,
     "duration": 117,
-    "sequence": 115
+    "dependsOn": 115
   },
   {
     "id": 117,
-    "duration": 219,
-    "sequence": 117
+    "duration": 219
   },
   {
     "id": 118,
     "duration": 219,
-    "sequence": 117
+    "dependsOn": 117
   },
   {
     "id": 119,
-    "duration": 470,
-    "sequence": 119
+    "duration": 470
   },
   {
     "id": 120,
     "duration": 470,
-    "sequence": 119
+    "dependsOn": 119
   },
   {
     "id": 121,
-    "duration": 93,
-    "sequence": 121
+    "duration": 93
   },
   {
     "id": 122,
     "duration": 93,
-    "sequence": 121
+    "dependsOn": 121
   },
   {
     "id": 123,
-    "duration": 55,
-    "sequence": 123
+    "duration": 55
   },
   {
     "id": 124,
     "duration": 55,
-    "sequence": 123
+    "dependsOn": 123
   },
   {
     "id": 125,
-    "duration": 323,
-    "sequence": 125
+    "duration": 323
   },
   {
     "id": 126,
     "duration": 323,
-    "sequence": 125
+    "dependsOn": 125
   },
   {
     "id": 127,
-    "duration": 140,
-    "sequence": 127
+    "duration": 140
   },
   {
     "id": 128,
     "duration": 140,
-    "sequence": 127
+    "dependsOn": 127
   },
   {
     "id": 129,
-    "duration": 195,
-    "sequence": 129
+    "duration": 195
   },
   {
     "id": 130,
     "duration": 195,
-    "sequence": 129
+    "dependsOn": 129
   },
   {
     "id": 131,
-    "duration": 166,
-    "sequence": 131
+    "duration": 166
   },
   {
     "id": 132,
     "duration": 166,
-    "sequence": 131
+    "dependsOn": 131
   },
   {
     "id": 133,
-    "duration": 63,
-    "sequence": 133
+    "duration": 63
   },
   {
     "id": 134,
     "duration": 63,
-    "sequence": 133
+    "dependsOn": 133
   },
   {
     "id": 135,
-    "duration": 104,
-    "sequence": 135
+    "duration": 104
   },
   {
     "id": 136,
     "duration": 104,
-    "sequence": 135
+    "dependsOn": 135
   },
   {
     "id": 137,
-    "duration": 175,
-    "sequence": 137
+    "duration": 175
   },
   {
     "id": 138,
     "duration": 175,
-    "sequence": 137
+    "dependsOn": 137
   },
   {
     "id": 139,
-    "duration": 112,
-    "sequence": 139
+    "duration": 112
   },
   {
     "id": 140,
     "duration": 112,
-    "sequence": 139
+    "dependsOn": 139
   },
   {
     "id": 141,
-    "duration": 326,
-    "sequence": 141
+    "duration": 326
   },
   {
     "id": 142,
     "duration": 326,
-    "sequence": 141
+    "dependsOn": 141
   },
   {
     "id": 143,
-    "duration": 80,
-    "sequence": 143
+    "duration": 80
   },
   {
     "id": 144,
     "duration": 80,
-    "sequence": 143
+    "dependsOn": 143
   },
   {
     "id": 145,
-    "duration": 186,
-    "sequence": 145
+    "duration": 186
   },
   {
     "id": 146,
     "duration": 186,
-    "sequence": 145
+    "dependsOn": 145
   },
   {
     "id": 147,
-    "duration": 51,
-    "sequence": 147
+    "duration": 51
   },
   {
     "id": 148,
     "duration": 51,
-    "sequence": 147
+    "dependsOn": 147
   },
   {
     "id": 149,
-    "duration": 247,
-    "sequence": 149
+    "duration": 247
   },
   {
     "id": 150,
     "duration": 247,
-    "sequence": 149
+    "dependsOn": 149
   },
   {
     "id": 151,
-    "duration": 58,
-    "sequence": 151
+    "duration": 58
   },
   {
     "id": 152,
     "duration": 58,
-    "sequence": 151
+    "dependsOn": 151
   },
   {
     "id": 153,
-    "duration": 68,
-    "sequence": 153
+    "duration": 68
   },
   {
     "id": 154,
     "duration": 68,
-    "sequence": 153
+    "dependsOn": 153
   }
 ]

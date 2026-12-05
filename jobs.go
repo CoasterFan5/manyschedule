@@ -7,9 +7,10 @@ import (
 )
 
 type JobsStruct = struct {
-	Id       int `json:"id"`
-	Duration int `json:"duration"`
-	Sequence int `json:"sequence"`
+	Id        int `json:"id"`
+	Duration  int `json:"duration"`
+	Sequence  int `json:"sequence"`
+	Completed bool
 }
 type JobsList = []JobsStruct
 
@@ -28,5 +29,10 @@ func ReadJobs() JobsList {
 		os.Exit(1)
 	}
 	json.Unmarshal(fData, &jobs)
+
+	for _, item := range jobs {
+		item.Completed = false
+	}
+
 	return jobs
 }

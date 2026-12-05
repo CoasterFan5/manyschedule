@@ -10,6 +10,7 @@ import (
 type MachineStruct struct {
 	Name         string   `json:"name"`
 	AssignedJobs JobsList `json:"jobs"`
+	JobDuration  int
 }
 
 type MachineSlice = []MachineStruct
@@ -20,6 +21,7 @@ func generateMachineSlice(count int) MachineSlice {
 		mc = append(mc, MachineStruct{
 			Name:         fmt.Sprintf("Machine #%d", m),
 			AssignedJobs: JobsList{},
+			JobDuration:  0,
 		})
 	}
 	return mc
