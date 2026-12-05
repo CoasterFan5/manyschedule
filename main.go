@@ -1,17 +1,14 @@
 package main
 
-import "fmt"
-
 func main() {
 
-	jobs := ReadJobs()
-	machines := generateMachineSlice(12)
-	sm := createSequenceMangaer()
+	jobManager := JobManager{}
+	jobManager.LoadFromFile()
 
-	sm = sequenceJobs(sm, jobs)
+	machineManager := MachineManager{}
+	machineManager.init(12)
+	machineManager.WriteSnapshot("init")
 
-	fmt.Println(jobs)
-	fmt.Println(machines)
-	fmt.Println(sm)
+	lpt(machineManager, jobManager)
 	// use a recursive pairwise style algorithm to schedule jobs
 }
