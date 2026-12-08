@@ -19,7 +19,7 @@ type MachineStruct struct {
 
 type MachineSlice = []*MachineStruct
 type MachineManager struct {
-	machines MachineSlice
+	Machines MachineSlice `json:"machines"`
 }
 
 func (mcm *MachineManager) init(machines int) {
@@ -29,12 +29,12 @@ func (mcm *MachineManager) init(machines int) {
 			Name:        fmt.Sprintf("Machine #%d", m),
 			Assignments: make(Assignments),
 		}
-		mcm.machines = append(mcm.machines, &machineItem)
+		mcm.Machines = append(mcm.Machines, &machineItem)
 	}
 }
 
 func (mc MachineManager) WriteSnapshot(name string) {
-	data, err := json.Marshal(mc.machines)
+	data, err := json.Marshal(mc.Machines)
 	if err != nil {
 		log.Panic(err)
 		os.Exit(1)
@@ -44,7 +44,7 @@ func (mc MachineManager) WriteSnapshot(name string) {
 }
 
 func (mc *MachineManager) GetAvailableMachine() *MachineStruct {
-	for _, machine := range mc.machines {
+	for _, machine := range mc.Machines {
 		if machine.ProcessingTimeRemaining == 0 {
 			return machine
 		}
@@ -53,7 +53,7 @@ func (mc *MachineManager) GetAvailableMachine() *MachineStruct {
 }
 
 func (mm MachineManager) Update(minute int) {
-	for _, machine := range mm.machines {
+	for _, machine := range mm.Machines {
 		// get the longest
 		max := 0
 		for start, job := range machine.Assignments {
@@ -71,9 +71,21 @@ func (mm MachineManager) Update(minute int) {
 	}
 }
 
-func (mm *MachineManager) CalculateResults() {
+type Results struct {
+	SumIdleTime     int             `json:"idleTimeSum"`
+	Makespan        int             `json:"makespan"`
+	AverageIdleTime float32         `json:"averageIdleTime"`
+	MachineManager  *MachineManager `json:"machineManager"`
+}
+
+func (mm *MachineManager) CalculateResults() Results {
+
+	r := Results{
+		MachineManager: mm,
+	}
+
 	latestEndTime := 0
-	for _, machine := range mm.machines {
+	for _, machine := range mm.Machines {
 		latestMachineEndTime := 0
 		processingTime := 0
 		for startTime, job := range machine.Assignments {
@@ -91,8 +103,22 @@ func (mm *MachineManager) CalculateResults() {
 		machine.ActiveTimeSum = processingTime
 	}
 
-	for _, machine := range mm.machines {
+	for _, machine := range mm.Machines {
 		machine.InactiveTotal = latestEndTime - machine.ActiveTimeSum
+		r.SumIdleTime += machine.InactiveTotal
 	}
+	r.Makespan = latestEndTime
+	r.AverageIdleTime = float32(r.SumIdleTime) / float32(len(mm.Machines))
 
+	return r
+}
+
+func (mm *Results) TakeSnapshot(name string) {
+	data, err := json.Marshal(mm)
+	if err != nil {
+		log.Panic(err)
+		os.Exit(1)
+	}
+	fileName := fmt.Sprintf("./snapshots/%s.json", name)
+	os.WriteFile(fileName, data, 0o777)
 }

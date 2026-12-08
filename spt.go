@@ -26,7 +26,7 @@ func spt(mm MachineManager, jm JobManager) {
 		mm.Update(minute)
 	}
 	// make a snapshot
-	mm.CalculateResults()
-	mm.WriteSnapshot("spt")
+	r := mm.CalculateResults()
+	r.TakeSnapshot("spt")
 	fmt.Println("done")
 }

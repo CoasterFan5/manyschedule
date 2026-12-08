@@ -26,7 +26,7 @@ func randAssignment(mm MachineManager, jm JobManager) {
 		mm.Update(minute)
 	}
 	// make a snapshot
-	mm.CalculateResults()
-	mm.WriteSnapshot("rand")
+	r := mm.CalculateResults()
+	r.TakeSnapshot("rand")
 	fmt.Println("done")
 }
